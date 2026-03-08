@@ -50,4 +50,42 @@ Build a payroll calculator that computes monthly salary for employees based on t
 
 Create a text document analyzer that reads a plain text file and generates comprehensive word statistics. The analyzer must: (1) Read the input file and normalize text by converting to lowercase and removing punctuation (keep only alphanumeric characters and spaces), (2) Tokenize the text into individual words, ignoring words with fewer than 3 characters, (3) Count the frequency of each unique word and store in a map/dictionary, (4) Exclude common stop words (provide a list of at least 20: the, and, is, at, which, on, a, an, as, are, was, were, been, be, have, has, had, do, does, did), (5) Calculate statistics: total word count, unique word count, average word length, longest word, and most frequent word. Implement classes: TextReader (reads and normalizes file content), WordCounter (tokenizes and counts frequencies), and StatisticsReport (generates formatted output). Provide methods: getTopNWords(n) returning the n most frequent words sorted by count descending, getWordsStartingWith(prefix) returning matching words sorted alphabetically, and exportReport(outputFilePath) writing all statistics to a formatted text file. Include a sample text file of at least 500 words for testing.
 
+---
+
+### Python project structure
+
+```
+├── payroll
+│   ├── __init__.py
+│   ├── models.py          # Employee, PaySlip, EmployeeType
+│   ├── processor.py       # PayrollProcessor logic
+│   └── demo.py            # Example usage for payroll
+├── text_analyzer
+│   ├── __init__.py
+│   ├── reader.py          # TextReader class
+│   ├── counter.py         # WordCounter class
+│   ├── report.py          # StatisticsReport class
+│   ├── demo.py            # Example usage for text analyzer
+│   └── sample.txt         # 500+ word sample input
+└── README.md              # this file
+```
+
+### Running the demos
+
+To execute the payroll calculator:
+
+```sh
+python -m payroll.demo
+```
+
+To run the text analyzer and generate a report:
+
+```sh
+python -m text_analyzer.demo
+```
+
+The text analyzer will read `text_analyzer/sample.txt` and write a report to `text_analyzer/report.txt`.
+
+---
+
 **Languages:** java, python
