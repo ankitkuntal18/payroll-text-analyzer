@@ -3,7 +3,6 @@ from typing import List, Dict
 
 
 class WordCounter:
-    # stop words list
     STOP_WORDS = {
         "the", "and", "is", "at", "which", "on", "a", "an", "as", "are",
         "was", "were", "been", "be", "have", "has", "had", "do", "does", "did"
@@ -14,7 +13,6 @@ class WordCounter:
         self.total_words = 0
 
     def process_text(self, text: str):
-        # tokenize by splitting on spaces
         for word in text.split():
             if len(word) < 3:
                 continue

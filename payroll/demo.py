@@ -3,7 +3,6 @@ from payroll.processor import PayrollProcessor
 
 
 def run_demo():
-    # create at least six employees covering combinations
     employees = [
         Employee(1, "Alice", EmployeeType.FULL_TIME, pay_rate=4000.00, is_union_member=False, has_retirement=True),
         Employee(2, "Bob", EmployeeType.FULL_TIME, pay_rate=2500.00, is_union_member=True, has_retirement=False),
@@ -13,14 +12,12 @@ def run_demo():
         Employee(6, "Fiona", EmployeeType.CONTRACTOR, pay_rate=150.00, is_union_member=True, has_retirement=True),
     ]
 
-    # hours or days map
-    # build a map from employee id to hours/days worked
     hours_days = {
-        employees[0].id: 0,  # full time doesn't use this value, pay_rate fixed
+        employees[0].id: 0,
         employees[1].id: 0,
-        employees[2].id: 100,  # part-time hours
-        employees[3].id: 130,  # above cap should be trimmed to 120
-        employees[4].id: 15,   # days
+        employees[2].id: 100,
+        employees[3].id: 130,
+        employees[4].id: 15,
         employees[5].id: 20,
     }
 

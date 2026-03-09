@@ -14,7 +14,7 @@ class Employee:
     id: int
     name: str
     employee_type: EmployeeType
-    pay_rate: float  # monthly salary for full time, hourly/daily rate for others
+    pay_rate: float
     is_union_member: bool = False
     has_retirement: bool = False
 
@@ -26,7 +26,3 @@ class PaySlip:
     tax_amount: float
     deductions: Dict[str, float] = field(default_factory=dict)
     net_pay: float = 0.0
-
-    def __post_init__(self):
-        # net_pay will be computed by payroll processor
-        pass
